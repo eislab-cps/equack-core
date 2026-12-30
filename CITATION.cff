@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Sissodiya
     given-names: Aditya
-repository-code: "https://github.com/adityasissodiya/equack-core"
+repository-code: "https://github.com/eislab-cps/equack-core"
 license: MIT
 keywords:
   - access-control
