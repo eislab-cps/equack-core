@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "equack-core: Research Prototype of EQuack, Offline Authorization Across Organizations with Trusted Authorities"
+title: "equack-core: Research Prototype of EQuack, Offline Authorization Across Organizations"
 type: software
 authors:
   - family-names: Sissodiya
